@@ -1,0 +1,11 @@
+{
+  "domain": "vdesk_fleet",
+  "name": "vdesk Fleet",
+  "codeowners": ["@Ya-Ri"],
+  "config_flow": true,
+  "documentation": "https://github.com/Ya-Ri/zenon-sovereign-llm/blob/main/docs/03-vdesk-fleet-adaptation.md",
+  "integration_type": "hub",
+  "iot_class": "local_polling",
+  "requirements": [],
+  "version": "1.0.0"
+}

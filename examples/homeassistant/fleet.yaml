@@ -1,0 +1,93 @@
+vdesk_fleet:
+  scan_interval: 5
+  hosts:
+    - id: pve
+      name: PVE hv1
+      kind: tcp
+      host: 10.10.10.1
+      port: 8006
+      manufacturer: vdesk.space
+      model: Proxmox VE 9.3 / Xeon D-1531
+      configuration_url: https://10.10.10.1:8006/
+
+    - id: pfsense
+      name: pfSense edge
+      kind: tcp
+      host: 192.168.10.100
+      port: 443
+      manufacturer: Netgate
+      model: pfSense CE (TCP/UDP 443 split)
+      configuration_url: https://192.168.10.100/
+
+    - id: npmplus
+      name: NPMplus proxy
+      kind: http
+      url: https://172.16.10.233:443/
+      verify_ssl: false
+      manufacturer: vdesk.space
+      model: Nginx Proxy Manager Plus
+      configuration_url: https://npm.vdesk.space/
+
+    - id: nextcloud_aio
+      name: Nextcloud AIO
+      kind: http
+      url: http://[fc8c:ad8b:ea66:a0f1:be24:11ff:fefd:6d53]:11000/status.php
+      manufacturer: Nextcloud
+      model: AIO on VM108
+      configuration_url: https://cloud.vdesk.space/
+
+    - id: home_assistant
+      name: Home Assistant
+      kind: http
+      url: http://127.0.0.1:8123/
+      manufacturer: Home Assistant
+      model: Core 2026.11.3
+      configuration_url: https://hass.vdesk.space/
+
+    - id: music_assistant
+      name: Music Assistant
+      kind: http
+      url: http://172.16.10.199:8095/info
+      manufacturer: Music Assistant
+      model: Server 2.10.13
+      configuration_url: https://ma.vdesk.space/
+
+    - id: openwebui
+      name: OpenWebUI
+      kind: http
+      url: http://172.16.10.214:3663/health
+      manufacturer: Open WebUI
+      model: 0.13.5 / admin API dual-stack
+      configuration_url: https://y.vdesk.space/
+
+    - id: bbb
+      name: BigBlueButton
+      kind: http
+      url: https://172.16.10.213/
+      verify_ssl: false
+      manufacturer: BigBlueButton
+      model: LXC113 / TURN 3479
+      configuration_url: https://bbb.vdesk.space/
+
+    - id: talk
+      name: Nextcloud Talk
+      kind: http
+      url: https://172.16.10.233:8443/
+      verify_ssl: false
+      manufacturer: Nextcloud
+      model: Talk signaling via NPMplus
+      configuration_url: https://talk.vdesk.space/
+
+    - id: oneagent
+      name: 1agent / remote Hermes
+      kind: static
+      manufacturer: vdesk.space
+      model: gpt-6-luna (remote default)
+      configuration_url: https://1agent.vdesk.space/
+
+    - id: zenon_lab
+      name: Zenon inference lab
+      kind: static
+      manufacturer: vdesk.space
+      model: Offline LLM lab (pending approval)
+      configuration_url: https://github.com/Ya-Ri/zenon-sovereign-llm
