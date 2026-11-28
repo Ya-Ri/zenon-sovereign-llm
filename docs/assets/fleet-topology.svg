@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-label="Animated vdesk fleet topology with Zenon lab behind a narrow bridge">
+  <title>Zenon fleet topology</title>
+  <style>
+    .bg{fill:#0a0a0a}.head{font:14px ui-monospace,monospace;fill:#f3feab;letter-spacing:1px}.small{font:11px ui-monospace,monospace;fill:#888}.label{font:13px ui-monospace,monospace;fill:#d8d8d8}.box{fill:#121212;stroke:#2f2f2f;stroke-width:1.5}.edge{fill:none;stroke:#f3feab;stroke-width:1.5;stroke-dasharray:5 9;opacity:.7;animation:flow 3.2s linear infinite}.node{fill:#f3feab;animation:pulse 3s ease-in-out infinite}.n2{animation-delay:.4s}.n3{animation-delay:.8s}.n4{animation-delay:1.2s}.n5{animation-delay:1.6s}
+    @keyframes flow{to{stroke-dashoffset:-28}}@keyframes pulse{0%,100%{opacity:.4}50%{opacity:1}}@media(prefers-reduced-motion:reduce){.edge,.node{animation:none}}
+  </style>
+  <rect class="bg" width="960" height="420"/>
+  <text x="40" y="50" class="head">VDESK SOVEREIGN FLEET — ZENON LAB STAYS BEHIND THE BRIDGE</text>
+  <path class="edge" d="M130 210H300M300 210C390 210 390 110 490 110M300 210C390 210 390 210 490 210M300 210C390 210 390 310 490 310M490 110H650M490 210H650M490 310H650M650 210H830"/>
+  <g>
+    <rect class="box" x="40" y="175" width="90" height="70" rx="6"/><circle class="node" cx="130" cy="210" r="5"/><text x="55" y="205" class="label">WAN</text><text x="55" y="227" class="small">:443</text>
+    <rect class="box" x="210" y="175" width="90" height="70" rx="6"/><circle class="node n2" cx="300" cy="210" r="5"/><text x="225" y="205" class="label">EDGE</text><text x="225" y="227" class="small">NPM+</text>
+    <rect class="box" x="450" y="75" width="40" height="70" rx="6"/><circle class="node n3" cx="490" cy="110" r="5"/><text x="402" y="104" class="small">APPS</text>
+    <rect class="box" x="450" y="175" width="40" height="70" rx="6"/><circle class="node n4" cx="490" cy="210" r="5"/><text x="402" y="204" class="small">BRIDGE</text>
+    <rect class="box" x="450" y="275" width="40" height="70" rx="6"/><circle class="node n5" cx="490" cy="310" r="5"/><text x="402" y="304" class="small">DATA</text>
+    <rect class="box" x="650" y="75" width="180" height="70" rx="6"/><text x="672" y="105" class="label">HERMES / OWUI</text><text x="672" y="127" class="small">REMOTE DEFAULT</text>
+    <rect class="box" x="650" y="175" width="180" height="70" rx="6"/><text x="672" y="205" class="label">NARROW SHIM</text><text x="672" y="227" class="small">INTERNAL ONLY</text>
+    <rect class="box" x="650" y="275" width="180" height="70" rx="6"/><text x="672" y="305" class="label">ZENON LAB</text><text x="672" y="327" class="small">APPROVAL REQUIRED</text>
+    <rect class="box" x="830" y="175" width="90" height="70" rx="6"/><text x="846" y="205" class="label">SENTINEL</text><text x="846" y="227" class="small">READ-ONLY</text>
+  </g>
+  <text x="40" y="398" class="small">No GPU claims. No perimeter change. No paid fallback. Provenance tags required.</text>
+</svg>

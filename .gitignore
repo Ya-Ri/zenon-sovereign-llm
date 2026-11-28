@@ -1,0 +1,25 @@
+# Never commit secrets, weights, images, or runtime state
+*.asmbin
+*.gguf
+*.bin
+*.iso
+*.pem
+*.key
+*.crt
+.env
+.env.*
+*.log
+*.db
+*.sqlite
+*.sqlite3
+__pycache__/
+*.pyc
+.DS_Store
+build/
+dist/
+node_modules/
+.gradle/
+local.properties
+google-services.json
+*.apk
+*.aab

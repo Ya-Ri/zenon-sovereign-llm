@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-label="Animated request-parallel sharding compared with tensor slicing">
+  <title>Zenon MPP-style request parallel shards</title>
+  <style>
+    .bg{fill:#0a0a0a}.head{font:14px ui-monospace,monospace;fill:#f3feab;letter-spacing:1px}.small{font:11px ui-monospace,monospace;fill:#888}.label{font:13px ui-monospace,monospace;fill:#d8d8d8}.box{fill:#121212;stroke:#2f2f2f;stroke-width:1.5}.flow{stroke:#f3feab;stroke-width:2;fill:none;stroke-dasharray:6 10;animation:flow 3s linear infinite;opacity:.75}.dot{fill:#f3feab;animation:pulse 2.4s ease-in-out infinite}.d2{animation-delay:.3s}.d3{animation-delay:.6s}.d4{animation-delay:.9s}
+    @keyframes flow{to{stroke-dashoffset:-32}}@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}@media(prefers-reduced-motion:reduce){.flow,.dot{animation:none}}
+  </style>
+  <rect class="bg" width="960" height="420"/>
+  <text x="40" y="50" class="head">MPP-STYLE THINKING: SHARD REQUESTS, NOT TENSORS</text>
+  <text x="40" y="74" class="small">Qwen3-0.6B fits in one runtime; keep the model whole and scale the queue</text>
+  <rect class="box" x="40" y="110" width="180" height="70" rx="6"/><text x="62" y="140" class="label">REQUEST QUEUE</text><text x="62" y="162" class="small">n concurrent calls</text>
+  <path class="flow" d="M220 145H320M220 145C360 145 350 240 430 240M220 145C360 145 350 330 430 330"/>
+  <rect class="box" x="430" y="110" width="180" height="70" rx="6"/><rect class="box" x="430" y="205" width="180" height="70" rx="6"/><rect class="box" x="430" y="295" width="180" height="70" rx="6"/>
+  <text x="452" y="140" class="label">SHARD A</text><text x="452" y="235" class="label">SHARD B</text><text x="452" y="325" class="label">SHARD C</text>
+  <circle class="dot" cx="610" cy="145" r="5"/><circle class="dot d2" cx="610" cy="240" r="5"/><circle class="dot d3" cx="610" cy="330" r="5"/>
+  <path class="flow" d="M610 145C720 145 700 240 770 240M610 240H770M610 330C720 330 700 240 770 240"/>
+  <rect class="box" x="770" y="205" width="150" height="70" rx="6"/><text x="790" y="235" class="label">RESULT</text><text x="790" y="257" class="small">ORDERED STREAM</text>
+  <circle class="dot d4" cx="845" cy="240" r="6"/>
+  <text x="40" y="398" class="small">Avoid fake "MPP" for a 0.6B model: tensor slicing costs more than it saves.</text>
+</svg>

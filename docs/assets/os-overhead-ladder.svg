@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-label="Animated benchmark ladder separating runtime cost from operating system overhead">
+  <title>Zenon OS overhead ladder</title>
+  <style>
+    .bg{fill:#0a0a0a}.axis{stroke:#2f2f2f;stroke-width:1}.bar{fill:#171717;stroke:#333}.core{fill:#f3feab;opacity:.85}.tax{fill:#4c5c34;opacity:.85}.label{font:13px ui-monospace,monospace;fill:#d8d8d8}.small{font:11px ui-monospace,monospace;fill:#888}.head{font:14px ui-monospace,monospace;fill:#f3feab;letter-spacing:1px}.sweep{fill:url(#sweep);animation:sweep 4s linear infinite}
+    @keyframes sweep{from{transform:translateX(-260px)}to{transform:translateX(980px)}}@media(prefers-reduced-motion:reduce){.sweep{animation:none;opacity:0}}
+  </style>
+  <defs><linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f3feab" stop-opacity="0"/><stop offset=".5" stop-color="#f3feab" stop-opacity=".14"/><stop offset="1" stop-color="#f3feab" stop-opacity="0"/></linearGradient></defs>
+  <rect class="bg" width="960" height="420"/><rect class="sweep" width="260" height="420"/>
+  <text x="40" y="52" class="head">OS-OVERHEAD ISOLATION LADDER</text>
+  <text x="40" y="76" class="small">same kernels where possible; only the host changes</text>
+  <line class="axis" x1="180" y1="110" x2="180" y2="350"/>
+  <g>
+    <text x="40" y="140" class="label">01 BARE METAL</text><rect class="bar" x="180" y="120" width="620" height="32"/><rect class="core" x="180" y="120" width="596" height="32"/>
+    <text x="40" y="198" class="label">02 LINUX ELF</text><rect class="bar" x="180" y="178" width="620" height="32"/><rect class="core" x="180" y="178" width="572" height="32"/><rect class="tax" x="752" y="178" width="48" height="32"/>
+    <text x="40" y="256" class="label">03 CONTAINER</text><rect class="bar" x="180" y="236" width="620" height="32"/><rect class="core" x="180" y="236" width="548" height="32"/><rect class="tax" x="728" y="236" width="72" height="32"/>
+    <text x="40" y="314" class="label">04 API STACK</text><rect class="bar" x="180" y="294" width="620" height="32"/><rect class="core" x="180" y="294" width="508" height="32"/><rect class="tax" x="688" y="294" width="112" height="32"/>
+  </g>
+  <g font-family="ui-monospace,monospace" font-size="10" fill="#8b8b8b"><text x="180" y="372">0</text><text x="430" y="372">50%</text><text x="680" y="372">100%</text></g>
+  <rect x="700" y="340" width="14" height="10" fill="#f3feab"/><text x="722" y="350" class="small">KERNEL WORK</text>
+  <rect x="840" y="340" width="14" height="10" fill="#4c5c34"/><text x="862" y="350" class="small">HOST TAX</text>
+  <text x="40" y="398" class="small">Author numbers are a signal, not a production SLA. Measure your own hardware.</text>
+</svg>

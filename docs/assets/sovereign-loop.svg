@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-label="Animated sovereign loop from kernel to developer interface and back">
+  <title>Zenon sovereign loop</title>
+  <style>
+    .bg{fill:#0a0a0a}.line{stroke:#f3feab;stroke-width:2;fill:none;opacity:.55;stroke-dasharray:8 12;animation:flow 4s linear infinite}
+    .glow{fill:#f3feab}.box{fill:#121212;stroke:#2f2f2f;stroke-width:1.5}.label{font:14px ui-monospace,monospace;fill:#d8d8d8;letter-spacing:1px}.small{font:11px ui-monospace,monospace;fill:#888;letter-spacing:1px}
+    .node{animation:pulse 2.8s ease-in-out infinite}.n2{animation-delay:.35s}.n3{animation-delay:.7s}.n4{animation-delay:1.05s}.n5{animation-delay:1.4s}
+    @keyframes flow{to{stroke-dashoffset:-40}}@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+    @media(prefers-reduced-motion:reduce){.line,.node{animation:none}}
+  </style>
+  <rect class="bg" width="960" height="420"/>
+  <text x="40" y="54" class="label" fill="#f3feab">GO SOVEREIGN — ZENON CONTROL LOOP</text>
+  <path class="line" d="M128 210C210 110 330 110 410 210S610 310 690 210 810 110 884 210"/>
+  <path class="line" d="M884 210C810 310 690 310 610 210S410 110 330 210 210 310 128 210" style="animation-direction:reverse"/>
+  <g>
+    <rect class="box" x="66" y="170" width="124" height="80" rx="6"/><circle class="node" cx="128" cy="210" r="8" fill="#f3feab"/><text x="86" y="200" class="small">KERNEL</text><text x="86" y="222" class="small">FAST PATH</text>
+    <rect class="box" x="350" y="170" width="124" height="80" rx="6"/><circle class="node n2" cx="412" cy="210" r="8" fill="#f3feab"/><text x="370" y="200" class="small">BRIDGE</text><text x="370" y="222" class="small">OPENAI API</text>
+    <rect class="box" x="630" y="170" width="124" height="80" rx="6"/><circle class="node n3" cx="692" cy="210" r="8" fill="#f3feab"/><text x="650" y="200" class="small">APP</text><text x="650" y="222" class="small">APK / WEB</text>
+    <rect class="box" x="820" y="170" width="112" height="80" rx="6"/><circle class="node n4" cx="876" cy="210" r="8" fill="#f3feab"/><text x="838" y="200" class="small">FLEET</text><text x="838" y="222" class="small">HERMES</text>
+    <rect class="box" x="380" y="330" width="200" height="56" rx="6"/><circle class="node n5" cx="480" cy="358" r="7" fill="#f3feab"/><text x="404" y="352" class="small">BENCHMARK + SENTINEL</text><text x="404" y="374" class="small">MEASURE, DON'T GUESS</text>
+  </g>
+  <path class="line" d="M480 286v44M876 250v80H580"/>
+  <text x="40" y="392" class="small">Credit: Alexey Fateev / alesha-pro / llm.asm (MIT)</text>
+</svg>

@@ -1,0 +1,28 @@
+# Internal-only inference container. Never publish through NPMplus.
+services:
+  zenon-infer:
+    build: .
+    image: zenon-infer:cpu
+    container_name: zenon-infer
+    restart: unless-stopped
+    ports:
+      # Loopback only; the bridge reaches this on the internal network.
+      - "127.0.0.1:8099:8080"
+    volumes:
+      # Read-only weights mounted from the host; no secrets in the image.
+      - ${MODEL_PATH:?set MODEL_PATH to a Qwen3-0.6B GGUF}:/models/model.gguf:ro
+      - /dev/hugepages:/dev/hugepages
+    ulimits:
+      memlock: -1
+    shm_size: "1gb"
+    command:
+      - --model
+      - /models/model.gguf
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8080"
+      - --ctx-size
+      - "4096"
+      - --n-gpu-layers
+      - "0"
